@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+openai
+qdrant-client
+langchain
+langchain-community
+langchain-openai
+pydantic
+python-dotenv
+tiktoken
+pypdf

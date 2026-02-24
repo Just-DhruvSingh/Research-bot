@@ -1,0 +1,18 @@
+Comparison: LoRA vs Full Fine-Tuning vs Prompt Tuning
+
+Full Fine-Tuning:
+- Updates all parameters
+- High compute cost
+- Large memory usage
+- Best performance in domain-specific tasks
+
+LoRA:
+- Low-rank matrix adaptation
+- Only small additional weights trained
+- 10x–100x fewer parameters
+- No inference latency increase
+
+Prompt Tuning:
+- Only soft prompts trained
+- Very lightweight
+- Performance gap vs full fine-tuning on small models

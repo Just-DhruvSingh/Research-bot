@@ -1,0 +1,10 @@
+Techniques to reduce LLM hallucinations:
+
+1. Retrieval-Augmented Generation (RAG)
+2. Self-consistency decoding
+3. Chain-of-thought prompting
+4. Fact-checking pipelines
+5. External verification APIs
+6. Tool-use agents
+7. Temperature tuning
+8. Fine-tuning on curated datasets
